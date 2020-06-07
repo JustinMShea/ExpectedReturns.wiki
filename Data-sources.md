@@ -3,7 +3,7 @@ Below is an overview of some data providers, data sources and data sets that are
 Of course, there are databases which make meticulous work in this sense at least unnecessary. Well known examples are WRDS, CRSP and Morningstar Direct. Unfortunately, such products and services are not open to everyone and data they allow to access to is copyrighted with sharing restrictions. 
 
 # Ilmanen's data sources and series
-The tables below are a summary of most of Mr. Ilmanen's book Appendix B, *"Data sources and data-series construction"*. 
+The tables below are a summary of most of Dr. Ilmanen's book Appendix B, *"Data sources and data-series construction"*. 
 
 Appendix sections B1 -- B3 are included, whereas sections B4 -- B6 are excluded as they are outside the scope of our project for now.
 However, from B6 are of interest specifications on illiquidity estimates and eventually notes on CPI and real GDP series. 
@@ -12,7 +12,7 @@ While reading the tables, please note the following:
 * To avoid confusion, subsections below are reported with the same names Ilmanen gave them.
 * The syntax "Author* (year, *)" is a citation from the book bibliography.
 * "???" signals that the reference wasn't found at a first glance and needs to be searched again.
-* "self-collected data" refer to data collected by Mr. Ilmanen himself. Clearly the data is used in his book, but to our knowledge is not open sourced.
+* "self-collected data" refer to data collected by Dr. Ilmanen himself. Clearly the data is used in his book, but to our knowledge is not open sourced.
 * Often the same or very similar data series are shared by several providers. In such cases consider the Link/Reference to be an example.
 
 ## Asset class and sector returns (B1)
