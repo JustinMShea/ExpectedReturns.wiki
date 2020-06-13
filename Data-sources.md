@@ -2,6 +2,11 @@ Below is an overview of some data providers, data sources and data sets that are
 
 Of course, there are databases which make meticulous work in this sense at least unnecessary. Well known examples are WRDS, CRSP and Morningstar Direct. Unfortunately, such products and services are not open to everyone and data they allow to access to is copyrighted with sharing restrictions. 
 
+##### Table of contents
+1. [Ilmanen's data sources and series](#ilmanens-data-sources-and-series)
+1. [Replication data sets](#replication-data-sets)
+<a name="headers"/>
+
 # Ilmanen's data sources and series
 The tables below are a summary of most of Dr. Ilmanen's book Appendix B, *"Data sources and data-series construction"*. 
 
