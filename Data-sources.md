@@ -86,3 +86,10 @@ While reading the tables, please note the following:
 |  Inflation   |  Consensus Economics US CPI                                                                 |  https://www.consensuseconomics.com/special-data/                                                         |         |
 |  Liquidity   |  BoE Financial Market Liquidity Index extended with Citi liquidity index (1990–1991, 2009)  |  Bank of England (2007), ???                                                                              |         |
 |  Volatility  |  CBOE S&P500 VIX                                                                            |  http://www.cboe.com/products/vix-index-volatility/vix-options-and-futures/vix-index/vix-historical-data  |         |
+
+# Replication data sets
+Some researchers (and companies), whose works we are interested in reproducing, make data sets used in their studies publicly available. Indeed, this happens precisely as an essential element to allow reproduction studies. Although this alone is insufficient to make the study fully *reproducible* in a strict sense, it certainly constitute a necessary (and much appreciated) step toward that ideal. In accordance with copyrights and intellectual rights, every work involved and the corresponding authors will always be cited and receive proper credit where they are being introduced, discussed and "reproduced".
+Below we gather the main sources to provide an overview:
+
+* **AQR data sets:** https://www.aqr.com/Insights/Datasets
+* 
