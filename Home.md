@@ -4,4 +4,4 @@ This wiki will serve as a in-repository document to provide brief overviews and 
 
 **Resources:**
 
-[[Data Sources from Ilmanen Appendix B | Data-sources]]
+[[Data Sources | Data-sources]]
