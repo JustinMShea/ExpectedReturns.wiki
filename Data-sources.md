@@ -97,4 +97,4 @@ Some researchers (and companies), whose works we are interested in reproducing, 
 Below we gather the main sources to provide an overview:
 
 * **AQR data sets:** https://www.aqr.com/Insights/Datasets
-* 
+* **Prof. Pastor's liquidity factor data:** https://faculty.chicagobooth.edu/-/media/faculty/lubos-pastor/data/liq_data_1962_2019.txt
